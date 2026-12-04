@@ -4,12 +4,12 @@
 
 <h1 align="center">Hi, I'm Bipesh Junior 👋</h1>
 
-<p align="center">
-  <strong>Frontend Developer | React | JavaScript | TypeScript | MERN</strong>
+ <p align="center">
+  <strong>Full Stack Developer | MERN Stack | React | Node.js | Express.js | MongoDB | JavaScript | TypeScript</strong>
 </p>
 
 <p align="center">
-  I build responsive web applications with React and modern JavaScript, with hands-on experience developing full-stack applications using the MERN stack.
+  I develop full-stack web applications using modern technologies, with a focus on writing clean, maintainable code and building practical solutions. I enjoy working across the frontend and backend, from creating intuitive user interfaces to developing RESTful APIs and integrating databases.
 </p>
 
 <p align="center">
@@ -28,11 +28,11 @@
 
 ## About Me
 
-I'm a frontend developer focused on building **responsive, accessible, and practical web applications**.
+I'm a **Full Stack Developer** focused on building **responsive, accessible, and practical web applications**.
 
-My primary focus is **React and modern JavaScript**, with experience building full-stack applications using **Node.js, Express.js, MongoDB, and REST APIs**.
+My primary tech stack includes **React, JavaScript, Node.js, Express.js, and MongoDB**. I enjoy working across the frontend and backend, developing intuitive user interfaces, building RESTful APIs, and integrating databases to create complete web applications.
 
-I enjoy turning ideas into functional products, learning through hands-on development, and continuously improving my frontend engineering skills.
+I enjoy turning ideas into functional products, solving real-world problems through code, and continuously improving my software development skills through hands-on projects.
 
 ---
 
@@ -129,23 +129,33 @@ The project demonstrates my ability to translate a visual concept into a respons
 
 ## GitHub Activity
 
+<!-- Profile Visitors Counter -->
+<p align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=bipesh369&label=Profile%20Visitors&color=60A5FA&style=for-the-badge"
+    alt="Profile Visitors"
+  />
+</p>
+
+<!-- GitHub Statistics & Contribution Streak -->
 <p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api?username=bipesh369&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&theme=transparent&title_color=60A5FA&icon_color=60A5FA&text_color=DBEAFE&bg_color=0F2A44"
-    alt="Bipesh Junior's GitHub Statistics"
+    alt="GitHub Statistics"
     width="49%"
   />
   <img
     src="https://streak-stats.demolab.com?user=bipesh369&hide_border=true&background=0F2A44&ring=60A5FA&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=BFDBFE&sideLabels=BFDBFE&dates=93C5FD"
-    alt="Bipesh Junior's GitHub Contribution Streak"
+    alt="GitHub Contribution Streak"
     width="49%"
   />
 </p>
 
+<!-- GitHub Activity Graph -->
 <p align="center">
   <img
     src="https://github-readme-activity-graph.vercel.app/graph?username=bipesh369&bg_color=0F2A44&color=DBEAFE&line=60A5FA&point=FFFFFF&area=true&area_color=1D4ED8&hide_border=true"
-    alt="Bipesh Junior's GitHub Activity Graph"
+    alt="GitHub Activity Graph"
     width="98%"
   />
 </p>
