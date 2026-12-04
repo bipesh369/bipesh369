@@ -117,7 +117,8 @@ The project demonstrates my ability to translate a visual concept into a respons
 
 <h3 align="center">Backend Development</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,postman" height="45" alt="Backend Technologies" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongoose" height="45" alt="Node.js, Express.js and Mongoose" />
+  <img src="https://img.shields.io/badge/REST_API-0F2A44?style=for-the-badge&logo=fastapi&logoColor=white" height="45" alt="REST API" />
 </p>
 
 <h3 align="center">Database & Authentication</h3>
