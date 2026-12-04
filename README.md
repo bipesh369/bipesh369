@@ -13,6 +13,9 @@
 </p>
 
 <p align="center">
+  <a href="https://bipeshjunior.com.np" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0F2A44?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://github.com/bipesh369">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
@@ -107,22 +110,24 @@ The project demonstrates my ability to translate a visual concept into a respons
 
 ## Technical Skills
 
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind" height="45" alt="React, JavaScript, TypeScript, HTML5, CSS3 and Tailwind CSS" />
+<h3 align="center">Frontend Development</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind,vite" height="45" alt="Frontend Technologies" />
 </p>
 
-### Backend & Database
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" height="45" alt="Node.js, Express.js and MongoDB" />
+<h3 align="center">Backend Development</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postman" height="45" alt="Backend Technologies" />
 </p>
 
-### Tools
+<h3 align="center">Database & Authentication</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" height="45" alt="Database and Authentication Technologies" />
+</p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vite,vscode" height="45" alt="Git, GitHub, Vite and Visual Studio Code" />
+<h3 align="center">Tools & Development Environment</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" height="45" alt="Development Tools" />
 </p>
 
 ---
